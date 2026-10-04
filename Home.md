@@ -1,7 +1,8 @@
 # Look Book
 
-A visual tour of Pen & Ink Tracker's features. See the [README](https://github.com/pentracereader-cmyk/penandinktracker#readme)
-for installation.
+![Pen & Ink Tracker](https://github.com/pentracereader-cmyk/penandinktracker/blob/main/00-hero.png)
+
+# Look Book
 
 ## Today — ready-to-ink pairings
 
