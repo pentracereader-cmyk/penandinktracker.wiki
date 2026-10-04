@@ -2,8 +2,6 @@
 
 ![Pen & Ink Tracker](https://github.com/pentracereader-cmyk/penandinktracker/blob/main/00-hero.png)
 
-# Look Book
-
 ## Today — ready-to-ink pairings
 
 ![Today view](https://raw.githubusercontent.com/pentracereader-cmyk/penandinktracker/main/docs/screenshots/01-today.png)
